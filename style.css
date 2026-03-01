@@ -1,0 +1,161 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #0f172a;
+  color: #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+}
+
+.app {
+  width: 100%;
+  max-width: 420px;
+  background: #020617;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.header-btns {
+  display: flex;
+  gap: 8px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+#progress {
+  margin: 8px 0 4px;
+  font-size: 14px;
+  opacity: 0.8;
+  height: 20px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 10px;
+  background: #1e293b;
+  border-radius: 999px;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+#progressFill {
+  height: 100%;
+  width: 0%;
+  background: #22c55e;
+  transition: width 0.3s ease;
+}
+
+.add-habit {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  background: #1e293b;
+  color: white;
+}
+
+button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #38bdf8;
+  color: #020617;
+  font-weight: bold;
+}
+
+#langBtn {
+  background: #1e293b;
+  color: #fff;
+  padding: 5px 10px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: #020617;
+  border: 1px solid #1e293b;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+/* Hizalamayı düzelten kritik kısım */
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+}
+
+.row span {
+  flex: 1;
+  word-break: break-all;
+  line-height: 1.4;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.delete-btn {
+  background: transparent;
+  color: #f87171;
+  font-size: 18px;
+  padding: 0;
+  margin-left: 5px;
+}
+
+input[type="checkbox"] {
+  margin: 0;
+  transform: scale(1.3);
+  cursor: pointer;
+}
+
+small {
+  opacity: 0.7;
+  font-size: 12px;
+}
+
+/* Light mode */
+.light { background: #f3f4f6; color: #020617; }
+.light .app { background: #ffffff; border: 1px solid #ddd; }
+.light li { background: #f9fafb; border-color: #e5e7eb; }
+.light input { background: #f1f5f9; color: #000; }
+.light #langBtn { background: #e2e8f0; color: #000; }

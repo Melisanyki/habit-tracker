@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Habit Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <div class="header">
+      <h1 id="mainTitle">Alışkanlık Takipçisi</h1>
+      <div class="header-btns">
+        <button id="langBtn">EN</button>
+        <button id="themeBtn">🌙</button>
+      </div>
+    </div>
+
+    <p id="progress"></p>
+    <div class="progress-bar">
+      <div id="progressFill"></div>
+    </div>
+
+    <div class="add-habit">
+      <input type="text" id="habitInput" placeholder="Yeni alışkanlık ekle..." />
+      <button id="addBtn">Ekle</button>
+    </div>
+
+    <ul id="habitList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
